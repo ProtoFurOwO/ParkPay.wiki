@@ -12,17 +12,17 @@ Guía de Instalación
 
 * 1. Base de Datos (Supabase)
 
-* * Crea un nuevo proyecto en Supabase.
+Crea un nuevo proyecto en Supabase.
 
-* * Guarda tu connection string de PostgreSQL (la necesitarás para el backend).
+Guarda tu connection string de PostgreSQL (la necesitarás para el backend).
 
-* * Ve al SQL Editor de Supabase.
+Ve al SQL Editor de Supabase.
 
-* * Ejecuta el script de la base de datos park_pay_db_postgres_corregido.sql para crear las tablas (Usuarios, Vehiculos, Tarifas, CajonesEstacionamiento) y los ENUMs.
+Ejecuta el script de la base de datos park_pay_db_postgres_corregido.sql para crear las tablas (Usuarios, Vehiculos, Tarifas, CajonesEstacionamiento) y los ENUMs.
 
-* * Ejecuta el script ReservasAnticipadas.sql para crear la tabla de reservas, las funciones, triggers y vistas.
+Ejecuta el script ReservasAnticipadas.sql para crear la tabla de reservas, las funciones, triggers y vistas.
 
-* * (Opcional) Ejecuta el script Datos_Iniciales_ParkPay.sql para poblar la base de datos con tarifas y cajones de ejemplo.
+(Opcional) Ejecuta el script Datos_Iniciales_ParkPay.sql para poblar la base de datos con tarifas y cajones de ejemplo.
 
 * 2. Backend (Node.js API)
 
