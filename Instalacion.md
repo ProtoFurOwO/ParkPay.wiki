@@ -38,10 +38,10 @@ npm install
 
 Crea un archivo .env en la raíz de la carpeta backend/ y añade tu connection string de Supabase:
 
-# Reemplaza con tu connection string de Supabase
+### Reemplaza con tu connection string de Supabase
 DATABASE_URL="`postgresql://postgres:[TU_PASSWORD]@[TU_HOST].supabase.co:5432/postgres`"
 
-# Puerto para el servidor local
+### Puerto para el servidor local
 PORT=5000
 
 ### Frontend (HTML/JS)
