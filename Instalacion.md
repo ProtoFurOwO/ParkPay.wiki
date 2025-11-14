@@ -28,30 +28,31 @@ Ejecuta el script `ReservasAnticipadas.sql` para crear la tabla de reservas, las
 
 Clona el repositorio:
 
-`git clone [https://github.com/TU_USUARIO/TU_REPO.git](https://github.com/TU_USUARIO/TU_REPO.git)`
-`cd TU_REPO/backend`
+`git clone https://github.com/ProtoFurOwO/ParkPay`
 
-Instala las dependencias:
+`cd ParkPay/backend`
+
+### Instala las dependencias:
 
 npm install
 
 Crea un archivo .env en la raíz de la carpeta backend/ y añade tu connection string de Supabase:
 
 # Reemplaza con tu connection string de Supabase
-DATABASE_URL="postgresql://postgres:[TU_PASSWORD]@[TU_HOST].supabase.co:5432/postgres"
+DATABASE_URL="`postgresql://postgres:[TU_PASSWORD]@[TU_HOST].supabase.co:5432/postgres`"
 
 # Puerto para el servidor local
 PORT=5000
 
-3. Frontend (HTML/JS)
+### Frontend (HTML/JS)
 
 No requiere instalación de dependencias. Puedes abrir el archivo Interfaz_Cliente_Visual_ParkPay.html directamente en tu navegador (aunque se recomienda un servidor local simple).
 
-Ejecución Inicial
+### Ejecución Inicial
 
 Iniciar el Backend:
 
-# Desde la carpeta /backend
+Desde la carpeta /backend
 npm start
 
 El servidor de la API estará corriendo en http://localhost:5000.
