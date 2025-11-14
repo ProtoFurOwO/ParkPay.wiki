@@ -4,7 +4,7 @@ El objetivo principal de Park-Pay es solucionar la ineficiencia y el estrés aso
 
 ## Alcance
 
-El sistema SÍ CUBRE:
+El sistema **SÍ** CUBRE:
 
 * Gestión y autenticación de usuarios.
 
@@ -24,7 +24,7 @@ El sistema SÍ CUBRE:
 
 * Una API RESTful que centraliza toda la lógica de negocio.
 
-El sistema NO CUBRE (en esta versión):
+El sistema **NO** CUBRE (en esta versión):
 
 * Integración con hardware de barreras físicas (plumas de acceso).
 
