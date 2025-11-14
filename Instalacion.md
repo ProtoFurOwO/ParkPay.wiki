@@ -10,7 +10,7 @@ Guía para configurar el entorno de desarrollo local.
 
 Guía de Instalación
 
-* 1. Base de Datos (Supabase)
+1. Base de Datos (Supabase)
 
 Crea un nuevo proyecto en Supabase.
 
@@ -24,7 +24,7 @@ Ejecuta el script ReservasAnticipadas.sql para crear la tabla de reservas, las f
 
 (Opcional) Ejecuta el script Datos_Iniciales_ParkPay.sql para poblar la base de datos con tarifas y cajones de ejemplo.
 
-* 2. Backend (Node.js API)
+2. Backend (Node.js API)
 
 Clona el repositorio:
 
